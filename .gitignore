@@ -3,7 +3,6 @@ media/
 footage/
 output/
 renders/
-transcripts/
 *.mp4
 *.mkv
 *.mov
