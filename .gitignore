@@ -1,0 +1,18 @@
+# Local media and generated outputs
+media/
+footage/
+output/
+renders/
+transcripts/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wav
+*.mp3
+*.srt
+*.vtt
+.env
+.venv/
+__pycache__/
+.DS_Store
