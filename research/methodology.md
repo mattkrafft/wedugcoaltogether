@@ -13,4 +13,4 @@ Tag trust, loyalty, betrayal, shared history, humor, investigation, action, conf
 After coverage is sufficient, cluster compatible scenes and identify plausible story arcs, gaps and alternate interpretations. Present candidates for creative review before locking a plot.
 
 ## Data conventions
-Episode files: research/season_NN/SNNENN.md. Stable IDs: S01E01-001, etc.; never reuse IDs. Status: candidate, source-supported, footage-verified, or rejected (with reason). Track episode coverage separately from individual scene verification. Keep full transcripts and media outside Git. Record provenance and avoid unsupported exact quotes.
+Episode files: research/season_NN/SNNENN.md. Stable IDs: S01E01-001, etc.; never reuse IDs. Status: candidate, source-supported, footage-verified, or rejected (with reason). Track episode coverage separately from individual scene verification. Keep media outside Git. User-supplied transcripts may be archived in transcripts/season_NN/SNNENN.md when requested; preserve source text and provenance, and do not treat archival as footage verification. Record provenance and avoid unsupported exact quotes.
